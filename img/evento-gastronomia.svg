@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#g)"/>
+  <circle cx="520" cy="60" r="90" fill="#ffffff" fill-opacity="0.08"/>
+  <circle cx="80" cy="290" r="110" fill="#ffffff" fill-opacity="0.06"/>
+  <text x="40" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" fill="#ffffff">Feira Gastronômica Sabores</text>
+  <text x="40" y="205" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="#e2e8f0">Culinária Típica • Food Trucks</text>
+</svg>

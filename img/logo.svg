@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60">
+  <rect width="48" height="48" x="6" y="6" rx="12" fill="#2563eb"/>
+  <path d="M22 18 L38 30 L22 42 Z" fill="#ffffff"/>
+  <text x="66" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#ffffff">Agenda<tspan fill="#38bdf8">MS</tspan></text>
+</svg>

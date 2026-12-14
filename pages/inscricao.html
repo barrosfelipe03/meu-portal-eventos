@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição & Reserva | AgendaMS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="../index.html" class="brand" aria-label="Página inicial AgendaMS">
+                <img src="../img/logo.svg" alt="Logotipo AgendaMS" width="160" height="40">
+            </a>
+            <nav aria-label="Menu principal">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="evento-detalhe.html">Detalhes</a></li>
+                    <li><a href="inscricao.html" class="ativo">Inscrição</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section-block">
+        <header class="section-header">
+            <h1>Cadastro & Reserva de Ingresso</h1>
+            <p>Preencha os dados abaixo para reservar sua vaga nos eventos da AgendaMS.</p>
+        </header>
+
+        <form action="#" method="get" class="form-portal">
+            <fieldset>
+                <legend>Dados do Participante</legend>
+
+                <div class="form-group">
+                    <label for="nome">Nome Completo *</label>
+                    <input type="text" id="nome" name="nome" placeholder="Ex.: Felipe Barros" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail para envio do ingresso *</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="quantidade">Quantidade de Ingressos (1 a 5) *</label>
+                        <input type="number" id="quantidade" name="quantidade" min="1" max="5" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="data_evento">Data Desejada *</label>
+                        <input type="date" id="data_evento" name="data_evento" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="cidade">Cidade / Estado *</label>
+                    <select id="cidade" name="cidade" required>
+                        <option value="" disabled selected>Selecione sua cidade...</option>
+                        <option value="campo-grande-ms">Campo Grande - MS</option>
+                        <option value="dourados-ms">Dourados - MS</option>
+                        <option value="tres-lagoas-ms">Três Lagoas - MS</option>
+                        <option value="corumba-ms">Corumbá - MS</option>
+                        <option value="outra">Outra Cidade</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Opções de Ingresso & Atividades</legend>
+
+                <div class="form-group">
+                    <span class="group-title">Categoria do Ingresso *</span>
+                    <div class="options-list">
+                        <label class="option-item" for="cat-pista">
+                            <input type="radio" id="cat-pista" name="categoria" value="pista" required>
+                            <span>Pista Gramado (R$ 80,00)</span>
+                        </label>
+                        <label class="option-item" for="cat-camarote">
+                            <input type="radio" id="cat-camarote" name="categoria" value="camarote">
+                            <span>Camarote Coberto (R$ 160,00)</span>
+                        </label>
+                        <label class="option-item" for="cat-vip">
+                            <input type="radio" id="cat-vip" name="categoria" value="vip">
+                            <span>Área VIP Frontstage (R$ 240,00)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <span class="group-title">Oficinas e Atividades Paralelas</span>
+                    <div class="options-list">
+                        <label class="option-item" for="oficina-musica">
+                            <input type="checkbox" id="oficina-musica" name="atividades" value="percussao">
+                            <span>Oficina de Percussão Regional</span>
+                        </label>
+                        <label class="option-item" for="oficina-gastronomia">
+                            <input type="checkbox" id="oficina-gastronomia" name="atividades" value="gastronomia">
+                            <span>Aula-Show de Culinária Sul-Mato-Grossense</span>
+                        </label>
+                        <label class="option-item" for="oficina-tech">
+                            <input type="checkbox" id="oficina-tech" name="atividades" value="tecnologia">
+                            <span>Painel de Inovação & Economia Criativa</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comprovante">Comprovante de Estudante (opcional para Meia-Entrada)</label>
+                    <input type="file" id="comprovante" name="comprovante" accept=".pdf,.jpg,.jpeg,.png">
+                </div>
+
+                <div class="form-group">
+                    <label for="observacoes">Observações ou Necessidades Especiais</label>
+                    <textarea id="observacoes" name="observacoes" rows="4" placeholder="Informe caso necessite de acessibilidade, intérprete de Libras ou tenha alguma dúvida..."></textarea>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary btn-block">Confirmar Reserva</button>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p><strong>AgendaMS — Portal Agenda Cultural & Eventos</strong></p>
+            <p>Contato: contato@agendams.com.br | Campo Grande - MS</p>
+            <p class="copyright">&copy; 2026 AgendaMS. Todos os direitos reservados. As informações de horários e valores estão sujeitas a alteração pelos organizadores.</p>
+        </div>
+    </footer>
+</body>
+</html>
